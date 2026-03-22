@@ -8,3 +8,4 @@ Simulates a Node.js app with build artifacts flowing to later steps:
 
 Expected OptiBot behavior: detect that lint, security audit, and unit tests can run in parallel, while build → e2e must stay sequential.
 # Run 1
+# Run 2
