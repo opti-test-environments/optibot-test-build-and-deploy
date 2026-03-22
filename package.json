@@ -1,0 +1,11 @@
+{
+  "name": "optibot-test-build-and-deploy",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "echo lint",
+    "audit": "echo audit",
+    "build": "echo build",
+    "test": "echo test",
+    "test:e2e": "echo e2e"
+  }
+}
